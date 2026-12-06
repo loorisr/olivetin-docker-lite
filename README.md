@@ -21,9 +21,9 @@ The binary is verified against the release's `checksums.txt`.
 ## Local build
 
 ```sh
-docker build --build-arg OLIVETIN_VERSION=3000.22.0 -t olivetin-lite .
+docker build --build-arg OLIVETIN_VERSION=3000.24.0 -t olivetin-lite .
 # extra Alpine packages:
-docker build --build-arg OLIVETIN_VERSION=3000.22.0 --build-arg EXTRA_PACKAGES="curl jq" -t olivetin-lite .
+docker build --build-arg OLIVETIN_VERSION=3000.24.0 --build-arg EXTRA_PACKAGES="curl jq" -t olivetin-lite .
 ```
 
 ## Deployment
