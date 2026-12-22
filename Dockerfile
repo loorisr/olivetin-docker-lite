@@ -37,7 +37,9 @@ LABEL org.opencontainers.image.title="OliveTin Lite" \
 
 # bash + ssh : scripts shell et actions via SSH ;
 # date/seq/tail/touch fournis par busybox.
-RUN apk add --no-cache ca-certificates tzdata bash openssh-client-default ${EXTRA_PACKAGES} \
+# L'image officielle n'est pas reconstruite à chaque correctif de sécurité Alpine.
+RUN apk upgrade --no-cache \
+ && apk add --no-cache ca-certificates tzdata bash openssh-client-default ${EXTRA_PACKAGES} \
  && adduser -D -u 1000 olivetin \
  && mkdir -p /config \
  && chown olivetin:olivetin /config
